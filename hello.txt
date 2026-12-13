@@ -1,1 +1,3 @@
 I am starting with my new commit
+hello git 
+hi git
